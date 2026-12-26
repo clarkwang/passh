@@ -65,7 +65,7 @@
 #define ERROR_MAX_TRIES  (200 + 5)
 
 char * const MY_NAME  = "passh";
-char * const VERSION_ = "1.0.2";
+char * const VERSION_ = "1.0.3";
 
 static struct {
     char *progname;
